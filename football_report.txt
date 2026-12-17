@@ -1,0 +1,26 @@
+Football Match Report
+League: eng.1
+Generated: 2026-12-17 13:00:03
+Filters: team=all, status=all
+--------------------------------------------------
+Brentford 0 - 0 Newcastle United
+  Status: Scheduled
+  Kick-off: 2026-12-19 12:30
+
+AFC Bournemouth 0 - 0 Coventry City
+  Status: Scheduled
+  Kick-off: 2026-12-19 15:00
+
+Leeds United 0 - 0 Fulham
+  Status: Scheduled
+  Kick-off: 2026-12-19 15:00
+
+Manchester City 0 - 0 Hull City
+  Status: Scheduled
+  Kick-off: 2026-12-19 15:00
+
+Liverpool 0 - 0 Tottenham Hotspur
+  Status: Scheduled
+  Kick-off: 2026-12-19 17:30
+--------------------------------------------------
+Matches found: 5 | Matches written: 5

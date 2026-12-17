@@ -1,0 +1,9 @@
+{
+    "league": "eng.1",
+    "team_filter": "",
+    "output_file": "football_report.txt",
+    "status_filter": "all",
+    "log_file": "automation.log",
+    "timeout_seconds": 10,
+    "web_port": 8765
+}

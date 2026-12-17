@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "401878414",
+      "date": "2026-08-01T16:30Z",
+      "name": "Heart of Midlothian at Aberdeen",
+      "competitions": [
+        {
+          "id": "401878414",
+          "date": "2026-08-01T16:30Z",
+          "status": {
+            "type": {
+              "description": "Full Time",
+              "completed": true,
+              "state": "post"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "2",
+              "team": {
+                "displayName": "Aberdeen"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "1",
+              "team": {
+                "displayName": "Heart of Midlothian"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878411",
+      "date": "2026-08-03T18:30Z",
+      "name": "Dundee at Celtic",
+      "competitions": [
+        {
+          "id": "401878411",
+          "date": "2026-08-03T18:30Z",
+          "status": {
+            "type": {
+              "description": "Full Time",
+              "completed": true,
+              "state": "post"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "1",
+              "team": {
+                "displayName": "Celtic"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "displayName": "Dundee"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878307",
+      "date": "2026-12-19T15:00Z",
+      "name": "Kilmarnock at Dundee United",
+      "competitions": [
+        {
+          "id": "401878307",
+          "date": "2026-12-19T15:00Z",
+          "status": {
+            "type": {
+              "description": "Scheduled",
+              "completed": false,
+              "state": "pre"
+            }
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "displayName": "Dundee United"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "displayName": "Kilmarnock"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

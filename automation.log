@@ -1,0 +1,91 @@
+2026-12-17 11:28:30 | INFO     | Script started with configuration: {'league': 'sco.1', 'team_filter': 'Celtic', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10}
+2026-12-17 11:28:30 | INFO     | League selected: sco.1
+2026-12-17 11:28:35 | INFO     | Matches retrieved from the API: 4
+2026-12-17 11:28:35 | INFO     | Matches remaining after filtering: 0
+2026-12-17 11:28:35 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 11:28:35 | INFO     | Script finished with exit code 0
+2026-12-17 11:34:23 | INFO     | Script started with configuration: {'league': 'sco.1', 'team_filter': 'Celtic', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10}
+2026-12-17 11:34:23 | INFO     | League selected: sco.1
+2026-12-17 11:34:28 | INFO     | Matches retrieved from the API: 4
+2026-12-17 11:34:28 | INFO     | Matches remaining after filtering: 0
+2026-12-17 11:34:28 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 11:34:28 | INFO     | Script finished with exit code 0
+2026-12-17 11:49:39 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 11:49:42 | INFO     | 127.0.0.1 - "GET / HTTP/1.1" 200 -
+2026-12-17 11:49:42 | INFO     | 127.0.0.1 - "GET /styles.css HTTP/1.1" 200 -
+2026-12-17 11:49:42 | INFO     | 127.0.0.1 - "GET /app.js HTTP/1.1" 200 -
+2026-12-17 11:49:43 | INFO     | 127.0.0.1 - "GET /api/state HTTP/1.1" 200 -
+2026-12-17 11:49:43 | INFO     | 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-17 11:49:43 | INFO     | 127.0.0.1 - "GET /api/log HTTP/1.1" 200 -
+2026-12-17 11:53:11 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 11:58:07 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:06:06 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_120602_306591_041057d4.txt
+2026-12-17 12:06:06 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:08:30 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_120824_743715_5817f116.txt
+2026-12-17 12:08:30 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:11:46 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:12:15 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_121210_351470_e7f10508.txt
+2026-12-17 12:12:15 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:15:22 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:16:35 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_121629_932549_9c543c15.txt
+2026-12-17 12:16:35 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:22:11 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:22:25 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_122219_255448_137f2623.txt
+2026-12-17 12:22:25 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:22:35 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:22:46 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_122241_317133_2e8fb828.txt
+2026-12-17 12:22:46 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:24:28 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:25:08 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_122502_216108_90901a9e.txt
+2026-12-17 12:25:08 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:29:13 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:31:39 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_123135_153661_d94e05b8.txt
+2026-12-17 12:31:39 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:35:28 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_123522_799965_10d31571.txt
+2026-12-17 12:35:28 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:37:55 | INFO     | Dashboard settings were saved.
+2026-12-17 12:38:25 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:38:35 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_123829_431122_43d191d1.txt
+2026-12-17 12:38:35 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:39:27 | INFO     | Dashboard settings were saved.
+2026-12-17 12:44:02 | INFO     | Dashboard settings were saved.
+2026-12-17 12:44:03 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_124357_191523_9fac635f.txt
+2026-12-17 12:44:03 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:49:26 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:49:38 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_124930_223113_c2af0618.txt
+2026-12-17 12:49:38 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 12:50:20 | INFO     | Dashboard settings were saved.
+2026-12-17 12:50:28 | INFO     | Dashboard settings were saved.
+2026-12-17 12:50:37 | INFO     | Dashboard settings were saved.
+2026-12-17 12:52:55 | INFO     | Dashboard settings were saved.
+2026-12-17 12:52:59 | INFO     | Script started with configuration: {'league': 'sco.1', 'team_filter': 'All teams', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10, 'web_port': 8765}
+2026-12-17 12:52:59 | INFO     | League selected: sco.1
+2026-12-17 12:53:03 | INFO     | Matches retrieved from the API: 4
+2026-12-17 12:53:03 | INFO     | Matches remaining after filtering: 0
+2026-12-17 12:53:03 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 12:53:29 | INFO     | Dashboard settings were saved.
+2026-12-17 12:53:32 | INFO     | Script started with configuration: {'league': 'eng.1', 'team_filter': 'All teams', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10, 'web_port': 8765}
+2026-12-17 12:53:32 | INFO     | League selected: eng.1
+2026-12-17 12:53:36 | INFO     | Matches retrieved from the API: 5
+2026-12-17 12:53:36 | INFO     | Matches remaining after filtering: 0
+2026-12-17 12:53:36 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 12:54:54 | INFO     | Dashboard server stopped by user.
+2026-12-17 12:57:19 | INFO     | Dashboard settings were saved.
+2026-12-17 12:57:36 | INFO     | Script started with configuration: {'league': 'eng.1', 'team_filter': '', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10, 'web_port': 8765}
+2026-12-17 12:57:36 | INFO     | League selected: eng.1
+2026-12-17 12:57:40 | INFO     | Matches retrieved from the API: 5
+2026-12-17 12:57:40 | INFO     | Matches remaining after filtering: 5
+2026-12-17 12:57:40 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 12:57:47 | INFO     | Script started with configuration: {'league': 'eng.1', 'team_filter': '', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10, 'web_port': 8765}
+2026-12-17 12:57:47 | INFO     | League selected: eng.1
+2026-12-17 12:57:48 | INFO     | Matches retrieved from the API: 5
+2026-12-17 12:57:48 | INFO     | Matches remaining after filtering: 5
+2026-12-17 12:57:48 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 12:59:35 | INFO     | Startup tests passed. Full results: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\test_files\test_results_20261217_125929_486878_7e7abe18.txt
+2026-12-17 12:59:35 | INFO     | Dashboard started at http://127.0.0.1:8765
+2026-12-17 13:00:02 | INFO     | Script started with configuration: {'league': 'eng.1', 'team_filter': '', 'output_file': 'football_report.txt', 'status_filter': 'all', 'log_file': 'automation.log', 'timeout_seconds': 10, 'web_port': 8765}
+2026-12-17 13:00:02 | INFO     | League selected: eng.1
+2026-12-17 13:00:03 | INFO     | Matches retrieved from the API: 5
+2026-12-17 13:00:03 | INFO     | Matches remaining after filtering: 5
+2026-12-17 13:00:03 | INFO     | Output file created: C:\Users\Admin\OneDrive - QA Tenancies\Desktop\Python2\foot-scores\football_report.txt
+2026-12-17 13:00:50 | INFO     | Dashboard server stopped by user.
